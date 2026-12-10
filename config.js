@@ -1,3 +1,2 @@
-// Site settings. Paste the Cloudflare Worker URL below to switch on Ask AI, e.g.
-// window.CT_CONFIG = { relay: 'https://mro-ai.your-name.workers.dev' };
-window.CT_CONFIG = { relay: '' };
+// Site settings. Ask AI goes through this relay (Cloudflare Worker).
+window.CT_CONFIG = { relay: 'https://mro-ai.rahul-pandey-79a.workers.dev' };
